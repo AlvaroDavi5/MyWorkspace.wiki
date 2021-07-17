@@ -16,7 +16,7 @@ Approaching areas such as: development techniques, design patterns, mapping of d
 <br/><br/>
 
 ## Technology:
-**Laguages:** JavaScript/Typescript/JSX + HTML + CSS  
+**Laguages:** JavaScript / TypeScript / JSX + HTML + CSS  
 **Framework:** Next.js  
 **UI-Tool:** Chakra-UI
 <br/><br/>
